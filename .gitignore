@@ -1,0 +1,9 @@
+# Logs generated at runtime — never commit these, they're machine-specific and can grow unbounded
+*.log
+
+# Backup archives themselves should never live in the repo
+*.tar.gz
+
+# Local test artifacts
+test_source/
+test_backups/
